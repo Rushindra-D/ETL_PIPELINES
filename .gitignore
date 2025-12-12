@@ -1,0 +1,14 @@
+# Ignore all .env files recursively
+**/.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Optional: ignore raw data folders
+**/data/raw/
